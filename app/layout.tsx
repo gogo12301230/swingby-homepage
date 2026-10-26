@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Outfit, Noto_Sans_KR } from "next/font/google";
+import { Outfit } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -7,9 +8,11 @@ const outfit = Outfit({
   variable: "--font-outfit",
 });
 
-const notoSansKR = Noto_Sans_KR({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
+const notoSansKR = localFont({
+  src: "./fonts/NotoSansKR-Variable.woff2",
+  weight: "300 900",
+  style: "normal",
+  display: "swap",
   variable: "--font-noto-sans-kr",
 });
 
